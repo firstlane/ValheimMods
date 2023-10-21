@@ -40,7 +40,8 @@
   </PropertyGroup>
   <PropertyGroup Condition="'$(OS)' == 'Windows_NT'">
     <StartAction>Program</StartAction>
-    <StartProgram>$(VALHEIM_INSTALL)\valheim.exe</StartProgram>
+    <!-- <StartProgram>$(VALHEIM_INSTALL)\valheim.exe</StartProgram> -->
+    <StartProgram>$(VALHEIM_INSTALL)\start_game_bepinex.sh</StartProgram>
     <StartArguments>-console</StartArguments>
     <StartWorkingDirectory>$(VALHEIM_INSTALL)</StartWorkingDirectory>
   </PropertyGroup>
